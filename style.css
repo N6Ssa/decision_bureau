@@ -594,6 +594,43 @@ body[data-page=home] .footer-intro { display: none; }
 .employee-visual span { height: 8px; border-radius: 8px; background: #ffffff1f; }
 .employee-visual span.is-active { background: #ff4b34; }
 .employee-caption { margin-top: 9px; color: #92958f; font-size: 10px; }
+@media (width > 899px) {
+  .calculator-box {
+    grid-template-columns: minmax(0, 1.3fr) minmax(320px, 1fr);
+    gap: 0;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: white;
+  }
+  .calculator-controls { padding: clamp(24px, 3vw, 48px); gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .calculator-controls > div { min-width: 0; border-radius: 10px; }
+  .calculator-controls > div:focus-within { border-color: var(--muted); background: white; }
+  .calculator-controls label { text-transform: none; letter-spacing: 0; font-size: 13px; }
+  .calculator-result {
+    padding: clamp(24px, 3vw, 48px);
+    gap: 28px;
+    border-radius: 0 19px 19px 0;
+    border-left: 1px solid var(--line);
+    background: #f8f7f4;
+    color: var(--ink);
+  }
+  .calculator-result h2 { color: var(--ink); margin-bottom: 16px; }
+  .calculator-result output { color: var(--accent); }
+  .calculator-result .button { margin-top: 24px; border-radius: 8px; }
+  .employee-panel { border-color: var(--line); padding-top: 20px; }
+  .employee-panel-head h2 { margin-bottom: 0; font-size: 18px; }
+  .employee-panel .calculator-kicker, .employee-total, .employee-caption { display: none; }
+  .calculator-kicker { color: var(--muted); }
+  .employee-stepper { grid-template-columns: 44px minmax(0, 72px) 44px; gap: 6px; margin-top: 12px; }
+  .employee-stepper button { width: 44px; height: 44px; border-color: var(--line); border-radius: 8px; background: white; color: var(--ink); }
+  .employee-stepper input { height: 44px; appearance: textfield; border-radius: 8px; background: white; color: var(--ink); font-size: 22px; }
+  .employee-stepper input::-webkit-inner-spin-button { appearance: none; }
+  .employee-stepper input:focus { box-shadow: inset 0 0 0 1px var(--muted); }
+  .employee-visual { max-width: 184px; margin-top: 12px; }
+  .employee-visual span { height: 4px; background: var(--line); }
+  .employee-visual span.is-active { background: var(--accent); }
+}
 .contact-card { background: var(--ink); color: white; }
 .contact-card > p { color: #d2d3cf; }
 .contact-card input { color: white; border-color: #737670; }
