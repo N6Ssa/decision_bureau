@@ -265,10 +265,10 @@ main h1 { font-size: clamp(44px, 6.3vw, 88px); max-width: 1150px; margin-bottom:
 .account-documents { counter-reset: documents; }
 .account-documents p { counter-increment: documents; font-size: 17px; line-height: 1.7; color: var(--body); }
 .account-documents p::before { content: '0' counter(documents); display: block; color: var(--accent); font-size: 11px; margin-bottom: 20px; }
-.foreign-report-intro { font-size: 20px; color: var(--body); max-width: 900px; margin-left: auto; }
+.foreign-report-intro { font-size: 20px; color: var(--body); max-width: 900px; }
 .penalty-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px; margin-top: 65px; }
 .penalty-grid p { font-size: 17px; color: var(--body); }
-.report-help { max-width: 700px; font-size: 20px; color: var(--body); line-height: 1.6; margin: 70px 0 45px auto; }
+.report-help { max-width: 700px; font-size: 20px; color: var(--body); line-height: 1.6; margin: 70px 0 45px; }
 .report-help a { color: var(--accent); font-weight: 400; }
 .report-documents { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
 .report-documents p { font-size: 16px; line-height: 1.7; color: var(--body); }
