@@ -207,6 +207,15 @@ main h1 { font-size: clamp(44px, 6.3vw, 88px); max-width: 1150px; margin-bottom:
 .document-grid .card { min-width: 0; }
 .document-grid .card img { display: block; margin-bottom: 24px; }
 .document-grid .card p { font-size: 16px; line-height: 1.7; }
+@media (width > 899px) {
+  .registration-columns { row-gap: 0; }
+  .registration-columns > div, .registration-columns .document-grid {
+    display: grid;
+    grid-template-rows: subgrid;
+  }
+  .registration-columns > div { grid-row: span 3; }
+  .registration-columns .document-grid { grid-row: span 2; }
+}
 .registration-steps { margin-top: 110px; }
 .registration-steps > h2 { font-size: clamp(36px, 4vw, 58px); font-weight: 400; line-height: 1.1; letter-spacing: -.05em; max-width: 1000px; margin-bottom: 64px; overflow-wrap: anywhere; }
 .step-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px; }
