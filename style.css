@@ -242,8 +242,12 @@ main h1 { font-size: clamp(44px, 6.3vw, 88px); max-width: 1150px; margin-bottom:
 .timeline li { border-top: 1px solid var(--line); padding: 21px 0; display: grid; grid-template-columns: 26px 1fr; gap: 25px; counter-increment: timeline; }
 .timeline li::before { content: '0' counter(timeline); font-size: 11px; color: var(--accent); padding-top: 4px; }
 .timeline p { font-size: 16px; color: var(--body); line-height: 1.7; }
-.audit-lead { margin-left: auto; max-width: 850px; color: var(--body); font-size: 20px; line-height: 1.65; }
+.audit-lead { max-width: 850px; color: var(--body); font-size: 20px; line-height: 1.65; }
 .audit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px; margin-top: 70px; counter-reset: audit; }
+@media (width > 899px) {
+  .audit h1 { font-size: clamp(44px, 4.5vw, 72px); margin-bottom: 36px; }
+  .audit-grid { margin-top: 32px; }
+}
 .audit-grid p { counter-increment: audit; padding: 25px 0; border-top: 1px solid var(--line); color: var(--body); font-size: 20px; }
 .audit-grid p::before { content: '0' counter(audit); display: block; font-size: 11px; color: var(--accent); margin-bottom: 26px; }
 .sbis { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; }
