@@ -220,10 +220,16 @@ main h1 { font-size: clamp(44px, 6.3vw, 88px); max-width: 1150px; margin-bottom:
 .step-card h3 { font-size: 23px; font-weight: 400; letter-spacing: -.035em; line-height: 1.3; margin-bottom: 25px; }
 .step-card p { font-size: 16px; line-height: 1.7; }
 .registration-steps > .button { margin-top: 50px; }
-.inspections-intro { max-width: 930px; margin-left: auto; color: var(--body); font-size: 18px; }
+.inspections-intro { max-width: 930px; color: var(--body); font-size: 18px; }
 .inspections-intro p + p { margin-top: 26px; }
 .inspections-intro strong { display: block; margin-top: 40px; color: var(--ink); font-size: 17px; font-weight: 400; }
 .inspection-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 56px; margin-top: 60px; }
+@media (width > 899px) {
+  .inspections h1 { font-size: clamp(44px, 4.5vw, 72px); margin-bottom: 36px; }
+  .inspections-intro p + p { margin-top: 18px; }
+  .inspections-intro strong { margin-top: 24px; }
+  .inspection-grid { margin-top: 32px; }
+}
 .inspection-card img { display: block; filter: brightness(0); margin-bottom: 28px; }
 .inspection-card p { font-size: 22px; line-height: 1.3; letter-spacing: -.035em; max-width: 23ch; }
 .recovery > h2 { font-size: 14px; font-weight: 400; line-height: 1.6; text-transform: lowercase; color: var(--muted); max-width: 700px; margin: -25px 0 65px; }
